@@ -29,10 +29,11 @@ a{text-decoration:none}
 .tag{display:inline-block;font-weight:900;font-size:12px;letter-spacing:1.4px;padding:9px 14px;border-radius:8px;background:#1F3B88;color:#fff;line-height:1.3}
 .tag.g{background:#A79C62;color:#101010}.tag.wh{background:#FDFDFC;color:#1F3B88}
 .h1{margin:24px 0 0;font-weight:900;font-size:clamp(36px,7vw,84px);line-height:1.13;letter-spacing:-0.03em}
+.h1:has(.hl,.hlg),.h2:has(.hl,.hlg),.h3:has(.hl,.hlg){line-height:1.3}
 .h2{margin:22px 0 0;font-weight:900;font-size:clamp(32px,5.4vw,68px);line-height:1.14;letter-spacing:-0.03em}
 .h3{margin:18px 0 0;font-weight:900;font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:-0.02em}
 .lead{margin:24px 0 0;font-weight:500;font-size:clamp(17px,2vw,23px);line-height:1.55}
-.hl,.hlg{padding:0 .18em;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl,.hlg{padding:0 .22em;margin:0 .02em;border-radius:.16em;line-height:1;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hl{background:#1F3B88;color:#fff}.hlg{background:#A79C62;color:#101010}
 .card{background:#FDFDFC;color:#101010;border:2px solid #101010;border-radius:clamp(20px,3vw,28px);box-shadow:clamp(5px,1vw,10px) clamp(5px,1vw,10px) 0 rgba(16,16,16,.2);padding:clamp(20px,3.2vw,32px)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(24px,3vw,36px);margin-top:clamp(36px,5vw,56px)}
@@ -338,7 +339,7 @@ html.ended,html.ended body{background:#FAFAF8}
 
 <footer class="ft">
 <span style="font-weight:700;font-size:13px;letter-spacing:3px">TRÊS AGÊNCIA DIGITAL</span>
-<span style="font-weight:500;font-size:14px;line-height:1.5">Recesso de fim de ano · WhatsApp (51) 99128-3664</span>
+<span style="font-weight:500;font-size:14px;line-height:1.5">WhatsApp (51) 99128-3664</span>
 </footer>
 
 <div class="sticky">
