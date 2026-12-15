@@ -98,15 +98,19 @@ a{text-decoration:none}
 @media(max-width:720px){.sticky{display:flex}.ft{padding-bottom:104px}.mq{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.pulse,.mq-t,.reel-t{animation:none}.reel{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.dup{display:none}.rv{opacity:1!important;transform:none!important}}
 #aviso{display:none;min-height:100vh;align-items:center;justify-content:center;background:#FAFAF8;margin:0}
-#aviso img{display:block;width:auto;height:auto;max-width:100%;max-height:100vh}
+#aviso img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 180px);min-height:320px;object-fit:contain}
+#aviso .fc{text-align:center;padding:4px 18px calc(24px + env(safe-area-inset-bottom));font-family:'Montserrat',system-ui,sans-serif}
+#aviso .fc p{margin:0 0 12px;font-weight:900;font-size:22px;letter-spacing:-.01em;color:#1F3B88}
+#aviso .fc a{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:999px;background:#1F3B88;color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+#aviso .fc a:focus-visible{outline:3px solid #A79C62;outline-offset:3px}
 .ended .pg{display:none!important}
-.ended #aviso{display:flex}
+.ended #aviso{display:flex;flex-direction:column}
 html.ended,html.ended body{background:#FAFAF8}
 </style>
 
 </head>
 <body>
-<main id="aviso"><img src="assets/aviso-recesso.webp" width="1080" height="1440" alt="Aviso de recesso de fim de ano. 24 e 25/12: recesso. 28 e 29/12: atendimento normal. 30/12 a 03/01: recesso. 04/01: estamos de volta. Chamou no WhatsApp até 30/12, garantiu as condições de 2026. A gente responde na volta. (51) 99128-3664."></main>
+<main id="aviso"><img src="assets/aviso-recesso.webp" width="1080" height="1440" alt="Aviso de recesso de fim de ano. 24 e 25/12: recesso. 28 e 29/12: atendimento normal. 30/12 a 03/01: recesso. 04/01: estamos de volta. Chamou no WhatsApp até 30/12, garantiu as condições de 2026. A gente responde na volta. (51) 99128-3664."><div class="fc"><p>Fale conosco</p><a href="https://wa.me/5551991283664" rel="noopener">Contato pelo WhatsApp</a></div></main>
 <div class="pg">
 <div class="prog" aria-hidden="true"></div>
 
