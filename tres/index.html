@@ -9,6 +9,7 @@
 <meta property="og:title" content="Três — Última chamada: condições de 2026">
 <meta property="og:description" content="Chamou até 30/12, garantiu. Depois, vale a tabela de 2027.">
 <meta property="og:type" content="website">
+<script>(function(){if(Date.now()>=Date.parse('2026-12-31T00:00:00-03:00')){document.documentElement.classList.add('ended');document.title='Aviso de recesso — Três Agência Digital';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F3B88'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23FDFDFC'%3E3%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,10 +97,16 @@ a{text-decoration:none}
 @media(max-width:560px){.br{grid-template-columns:1fr auto;grid-template-areas:"l t" "b b";gap:6px 12px}.cta .pill{width:100%}.row{padding:12px 14px}.chip{font-size:15px;padding:10px 16px}}
 @media(max-width:720px){.sticky{display:flex}.ft{padding-bottom:104px}.mq{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.pulse,.mq-t,.reel-t{animation:none}.reel{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.dup{display:none}.rv{opacity:1!important;transform:none!important}}
+#aviso{display:none;min-height:100vh;align-items:center;justify-content:center;background:#FAFAF8;margin:0}
+#aviso img{display:block;width:auto;height:auto;max-width:100%;max-height:100vh}
+.ended .pg{display:none!important}
+.ended #aviso{display:flex}
+html.ended,html.ended body{background:#FAFAF8}
 </style>
 
 </head>
 <body>
+<main id="aviso"><img src="assets/aviso-recesso.webp" width="1080" height="1440" alt="Aviso de recesso de fim de ano. 24 e 25/12: recesso. 28 e 29/12: atendimento normal. 30/12 a 03/01: recesso. 04/01: estamos de volta. Chamou no WhatsApp até 30/12, garantiu as condições de 2026. A gente responde na volta. (51) 99128-3664."></main>
 <div class="pg">
 <div class="prog" aria-hidden="true"></div>
 
@@ -332,7 +339,9 @@ a{text-decoration:none}
   var set = function (k, v) {
     doc.querySelectorAll('[data-cd="' + k + '"]').forEach(function (n) { n.textContent = v; });
   };
+  var CUT = Date.parse('2026-12-31T00:00:00-03:00');
   function tick() {
+    if (Date.now() >= CUT) { root.classList.add('ended'); doc.title = 'Aviso de recesso — Três Agência Digital'; }
     var d = Math.max(0, END - Date.now());
     var days = Math.floor(d / 86400000); d -= days * 86400000;
     var h = Math.floor(d / 3600000); d -= h * 3600000;
